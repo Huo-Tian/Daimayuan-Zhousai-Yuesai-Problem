@@ -6,11 +6,11 @@
 
 [DMY月赛-OldOJ](http://oj.daimayuan.top/contest/) 
 
-2.已经将所有DYP项目上有的代码全部搬运过来了
+2.已经将DYP项目上所有 有的代码全部搬运过来了
 
 全称Daimayuan-Zhousai-Yuesai-Problem，简称DZYP(原来只有Zhousai的，叫DZP)
 
-2.现在更新到DMY Round 81及DMY Yuesai 202610(202608 Codes Included).
+2.现在更新到DMY Round 84及DMY Yuesai 202611.
 
 3.目前为399文件(C++ + markdown, 包含.vscode、代码文件夹、Markdown)。
 
@@ -32,11 +32,13 @@
 
 7.由于个人原因，2026-07-26~2026-08-21不会更新
 
+8.由于人流量原因，2026-11-26~2026-11-30不会更新
+
 ## 协议
 
 本项目协议为Apache License 2.0.
 
-Huotian© 2026 允许复刻
+Huotian© 2026 除授权允许复刻权限之外，不允许复刻
 
 Wrote in Xi'an, Shaanxi, China.
-***Huo-Tian & HuoTian2016 & Huo-Tian2016***
+***Huo-Tian & HuoTian2016 & Huo-Tian2016(roBot)***
